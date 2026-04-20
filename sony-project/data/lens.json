@@ -1,0 +1,17 @@
+[
+  {
+    "model": "ILCE-6700",
+    "name": "Sony Alpha 6700",
+    "imageUrl":"/images/OIP.jpg"
+  },
+  {
+    "model": "ILCE-7M5",
+    "name": "Sony Alpha 7M5",
+    "imageUrl": "/images/OIP1.jpg"
+  },
+  {
+    "model": "ILCE-1M2",
+    "name": "Sony Alpha 1M2",
+    "imageUrl": "/images/OIP2.jpg"
+  }
+]
